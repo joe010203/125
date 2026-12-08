@@ -101,21 +101,21 @@ proxy-groups:
 rule-providers:
   banad:           {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"}
   banprogramad:    {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list"}
-  steamcn:         {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list"}
-  youtube:         {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list"}
+  steamcn:         {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/SteamCN.list"}
+  youtube:         {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/YouTube.list"}
   openai:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/OpenAI.list"}
   claude:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Claude.list"}
   gemini:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Gemini.list"}
-  epic:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list"}
-  origin:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Origin.list"}
-  sony:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list"}
-  steam:           {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Steam.list"}
-  nintendo:        {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Nintendo.list"}
-  googlecnproxyip: {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleCNProxyIP.list"}
-  lan:             {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list"}
-  unban:           {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list"}
+  epic:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Epic.list"}
+  origin:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Origin.list"}
+  sony:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Sony.list"}
+  steam:           {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Steam.list"}
+  nintendo:        {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Nintendo.list"}
+  googlecnproxyip: {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/GoogleCNProxyIP.list"}
+  lan:             {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/LocalAreaNetwork.list"}
+  unban:           {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/UnBan.list"}
   chinadomain:     {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list"}
-  chinamedia:      {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list"}
+  chinamedia:      {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/ChinaMedia.list"}
   chinacompanyip:  {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list"}
   chinaip:         {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list"}
   direct:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Direct.list"}
