@@ -106,6 +106,7 @@ rule-providers:
   openai:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/OpenAI.list"}
   claude:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Claude.list"}
   gemini:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Gemini.list"}
+  ai:              {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/AI.list"}
   epic:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Epic.list"}
   origin:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Origin.list"}
   sony:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Sony.list"}
@@ -131,6 +132,7 @@ rules:
   - RULE-SET,openai,🧠 GPT-Claude
   - RULE-SET,claude,🧠 GPT-Claude
   - RULE-SET,gemini,✨ Gemini
+  - RULE-SET,ai,✨ Gemini
   - RULE-SET,epic,🎮 游戏平台
   - RULE-SET,origin,🎮 游戏平台
   - RULE-SET,sony,🎮 游戏平台
