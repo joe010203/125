@@ -1,4 +1,3 @@
-# 内容: 加密货币交易所(Binance/Bybit/Bitget/Kraken)+PayPal
 # Binance 币安
 DOMAIN-KEYWORD,binance
 DOMAIN-SUFFIX,binance.com
@@ -13,7 +12,3 @@ DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bitget.com
 # Kraken
 DOMAIN-SUFFIX,kraken.com
-# PayPal
-DOMAIN-SUFFIX,paypal.com
-DOMAIN-SUFFIX,paypalobjects.com
-DOMAIN-SUFFIX,paypal.me
