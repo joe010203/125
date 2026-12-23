@@ -1,0 +1,15 @@
+# 内容: 加密货币交易所(Binance/Bybit/Bitget/Kraken)
+# Binance 币安
+DOMAIN-KEYWORD,binance
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,bntrace.com
+DOMAIN-SUFFIX,bnappzh.co
+# Bybit
+DOMAIN-SUFFIX,bybit.com
+# Bitget
+DOMAIN-SUFFIX,bitget.com
+# Kraken
+DOMAIN-SUFFIX,kraken.com

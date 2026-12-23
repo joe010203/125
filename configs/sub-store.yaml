@@ -32,6 +32,17 @@ proxy-groups:
       - DIRECT
     include-all-proxies: true
 
+  - name: "💰 交易所"
+    type: select
+    proxies:
+      - "🇺🇲 美国节点"
+      - "⚖️ 美国均衡"
+      - "🇸🇬 新加坡节点"
+      - "⚖️ 新加坡均衡"
+      - "🚀 节点选择"
+      - DIRECT
+    include-all-proxies: true
+
   - name: "🎮 游戏平台"
     type: select
     proxies:
@@ -107,6 +118,7 @@ rule-providers:
   claude:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Claude.list"}
   gemini:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Gemini.list"}
   ai:              {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/AI.list"}
+  crypto:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Crypto.list"}
   epic:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Epic.list"}
   origin:          {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Origin.list"}
   sony:            {type: http, behavior: classical, format: text, interval: 86400, url: "https://raw.githubusercontent.com/joe010203/125/refs/heads/main/rules/Sony.list"}
@@ -133,6 +145,7 @@ rules:
   - RULE-SET,claude,🧠 GPT-Claude
   - RULE-SET,gemini,✨ Gemini
   - RULE-SET,ai,✨ Gemini
+  - RULE-SET,crypto,💰 交易所
   - RULE-SET,epic,🎮 游戏平台
   - RULE-SET,origin,🎮 游戏平台
   - RULE-SET,sony,🎮 游戏平台
